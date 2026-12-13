@@ -1,4 +1,4 @@
-const CACHE_NAME = 'villain-origin-v4-bridge225';
+const CACHE_NAME = 'villain-origin-v5-bridge225';
 const urlsToCache = [
   '/villain-origin/',
   '/villain-origin/index.html',
